@@ -78,6 +78,7 @@ FIPS is a self-organizing, end-to-end encrypted mesh network that uses Nostr key
 ## Libraries
 
 - [fips-mesh](https://crates.io/crates/fips-mesh) - Embed a FIPS node in a Rust program. The crate is `fips-mesh` and the library is imported as `fips`.
+- [fips-tcp](https://github.com/mmalmi/fips-tcp) - Rust and TypeScript libraries providing reliable, ordered TCP byte streams directly over authenticated FIPS service datagrams without an IP or TUN layer.
 
 ## Examples
 
