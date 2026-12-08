@@ -62,6 +62,7 @@ FIPS is a self-organizing, end-to-end encrypted mesh network that uses Nostr key
 - [fips2go](https://github.com/fr34aky/fips2go) - Android app that embeds the FIPS daemon as a VpnService, with per-app split tunneling and `.fips` DNS. Also on [Zapstore](https://zapstore.dev/apps/org.fips.android).
 - [Myco](https://github.com/Origami74/myco) - Share apps phone to phone in a neighborhood, so they keep working offline over a FIPS mesh. Also on [Zapstore](https://zapstore.dev/apps/app.myco).
 - [Nostr Vault](https://github.com/btcforplebs/nostr-vault) - Personal Nostr relay on phone, Mac and browser, reachable directly at its npub over FIPS.
+- [nostr-vpn](https://github.com/mmalmi/nostr-vpn) - Private mesh VPN using a FIPS data plane with Nostr identities, signed enrollment rosters, MagicDNS, subnet routes and exit nodes, for desktop, mobile and CLI.
 - [Wingman](https://github.com/OtherStuffAI) - Human and agent workspace whose apps, backend and agent boxes talk over FIPS.
 
 ## Tools and Integrations
