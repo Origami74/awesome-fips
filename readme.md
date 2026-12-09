@@ -66,6 +66,7 @@ FIPS is a self-organizing, end-to-end encrypted mesh network that uses Nostr key
 
 ## Tools and Integrations
 
+- [Archipelago](https://archipelago.builders) - Self-hosted Bitcoin node OS that uses FIPS to link home servers, federate with peers and reach its Android companion app.
 - [fips-exit-gate](https://github.com/fr34aky/fips-exit-gate) - Paid SOCKS5 internet exit for the mesh, with npub-derived authentication.
 - [fips-initramfs](https://github.com/jmcorgan/fips-initramfs) - Unlock a LUKS-encrypted server over the mesh during early boot, with no inbound reachability needed.
 - [fips-shield](https://github.com/fr34aky/fips-shield) - Layer-7 protection for services exposed over FIPS, with profiles for Nostr relays, HTTP and TCP.
