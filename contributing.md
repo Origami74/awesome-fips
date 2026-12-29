@@ -20,6 +20,12 @@
 - The project must be open source or freely usable.
 - Don't add a project that is only an announcement or a plan.
 
+## Commits
+
+Commits must not list Claude as author or co-author. Remove any `Co-Authored-By: Claude ...` line before you open a pull request. CI rejects pull requests that have one.
+
+If you already pushed one, run `git rebase -i main`, mark the commit `reword`, delete the line and force-push your branch.
+
 ## Updating the list
 
 Pull requests that fix dead links, correct descriptions or remove projects that have gone stale are always welcome.

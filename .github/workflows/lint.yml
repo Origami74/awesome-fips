@@ -11,6 +11,25 @@ permissions:
   contents: read
 
 jobs:
+  attribution:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          ref: ${{ github.event.pull_request.head.sha }}
+      - name: Reject commits that credit Claude
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+          HEAD: ${{ github.event.pull_request.head.sha }}
+        run: |
+          log=$(git log --format='commit %h%nauthor <%ae>%ncommitter <%ce>%n%B' "$BASE..$HEAD")
+          if grep -iE '^(commit |author |committer |co-authored-by:.*<noreply@anthropic\.com>)' <<<"$log" | grep -iB3 'noreply@anthropic\.com'; then
+            echo "::error::Remove Claude as author or co-author from these commits. See contributing.md."
+            exit 1
+          fi
+
   awesome-lint:
     runs-on: ubuntu-latest
     steps:
